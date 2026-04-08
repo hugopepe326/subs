@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "src/app/api/burn/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/process/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/transcribe/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/upload/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/video/route.ts": {
+      "maxDuration": 300
+    }
+  },
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
